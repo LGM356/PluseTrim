@@ -1,6 +1,7 @@
 # PulseTrim v3.1 — Native Windows 11 RAM, CPU, Game FPS & Storage Optimizer
 
 **PulseTrim** is a native **.NET 8 WPF** desktop utility for Windows 11 designed to safely reclaim idle RAM, stop useless background CPU-spiking tasks, optimize Windows & gaming performance, and clean junk files across all connected internal and external drives—without ever randomly killing your personal apps or Windows core processes.
+<img width="1071" height="690" alt="image" src="https://github.com/user-attachments/assets/ea463cc9-d9ea-43ab-b502-64bf839e6242" />
 
 ## Key Features
 
